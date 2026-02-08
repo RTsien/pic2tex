@@ -1,0 +1,22 @@
+api:
+  # OpenAI 兼容 API 地址
+  # LM Studio 本地: http://localhost:1234/v1
+  # 远程 Qwen:     https://dashscope.aliyuncs.com/compatible-mode/v1
+  # OpenAI:        https://api.openai.com/v1
+  base_url: http://localhost:1234/v1
+
+  # API 密钥（LM Studio 本地可填任意值）
+  api_key: lm-studio
+
+  # 模型名称
+  # LM Studio:  根据已加载的模型名称填写，如 qwen2.5-vl-7b-instruct
+  # 远程 Qwen:  qwen-vl-max / qwen-vl-plus
+  # OpenAI:     gpt-4o / gpt-4o-mini
+  model: qwen2.5-vl-7b-instruct
+
+shortcut:
+  # 快捷键配置（修改后需重启应用）
+  key: "5"
+  modifiers:
+    - ctrl
+    - shift
